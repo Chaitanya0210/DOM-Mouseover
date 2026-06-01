@@ -1,0 +1,18 @@
+.A{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+    height:100vh;
+}
+
+.B{
+    border:2px solid black;
+    height:200px;
+    width:200px;
+    display:flex;
+    text-align: center;
+    font-weight: 900;
+    align-items: center;
+    background-color: orange;
+}
